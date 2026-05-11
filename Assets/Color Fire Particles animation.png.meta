@@ -1,0 +1,1499 @@
+fileFormatVersion: 2
+guid: ad3cd897e577b7d4486294e1a1a28748
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Color Fire Particles animation_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93aa74cbf9c649e4693b73781fc18c4b
+      internalID: -885146331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_1
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8cc30cecbb404c140914a14c5693ddbd
+      internalID: 3225310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_2
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d25cfe150635444290b013b3b133868
+      internalID: 628461703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_3
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed09224f5062dbe49bbaaf6cfeebd20e
+      internalID: 1118892329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_4
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdae568edb2e13847bc0b568bff6db1f
+      internalID: 2084791506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_5
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 4389
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ec77b10cec73b1c49a29cb7562f9b388
+      internalID: -1799055717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67b09699bb66d45428a01ad195d99ae2
+      internalID: -827769218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_7
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b8c8ad79f78ed94eae1b516d3c89dbd
+      internalID: 740560140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_8
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed93785984b562a42b5f3b29baab0765
+      internalID: -1319338337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_9
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 862a19d65a5d62547ae5aec8e05e590f
+      internalID: -184556712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_10
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1cc6278c3fe62b4291cbbe78acf7b16
+      internalID: 773489308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_11
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 3902
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 11d1e12a870db444090f6f4639fc5695
+      internalID: -1769453010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd22b2c76b77dcc43b41378f535cbcf6
+      internalID: -867849505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_13
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d2cf544d00994b41937303687f8cce2
+      internalID: 398413484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_14
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2a0c8aa22cfecbc4eab843a40b5e23c7
+      internalID: -342805746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_15
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c077e14eeddacf4f9025595ed9fa1a1
+      internalID: -677687903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_16
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9dd9c961c3505b449fc746b6916e993
+      internalID: 372226864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_17
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 3415
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0d91e85e5f713704e928169b3a8532d9
+      internalID: -1699008752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56a7642c1b1c094439a26d4766471d64
+      internalID: -1923166079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_19
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f0474713c3d0514983720e1778c3fd7
+      internalID: -641631536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_20
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 769ddd1a859b5bc43bfa6657828e3c3a
+      internalID: -1220084468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_21
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d52f661bdc323241afe716365bc0c44
+      internalID: -1778781899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_22
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b6fc0a037c2bfe46bcb54e140ab91a8
+      internalID: -1868873411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_23
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 2928
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2ca8e300c44f7f4eaa5bfc677d4d0d2
+      internalID: 580862131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95b8416f56c43f94c959e67fcf56854d
+      internalID: 355571120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_25
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09c2ef46649a63d4097f7640765dc603
+      internalID: 584756817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_26
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5abc98d99babf441a53f27f0d78b93a
+      internalID: 695410163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_27
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 50d6e6659edb83d4d9fe60aae94105fe
+      internalID: 1105148815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_28
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f95b715c3ffd76409e00e191947f8f3
+      internalID: -472137383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_29
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 2441
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fdd6bf22c149054c9a2907f8cbbbeaa
+      internalID: 1898998550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c0c0572329dcbe46a656d2a9abb9dc9
+      internalID: 1966457423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_31
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d7d7be358d929374bb8794bc615ac64a
+      internalID: 9639592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_32
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 432a5ac0f26ea5040ab4a60a64d5129d
+      internalID: 246472101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_33
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a14363176b1912429d48cc8549ce203
+      internalID: 400921123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_34
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07e0344b635f8bf4ea5e3e1e2826b3c4
+      internalID: -118284702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_35
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 1954
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e58f29b7542adfc438048ff10b8536e4
+      internalID: -558102300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f0a249ae0699144b8f2528e299e32ef
+      internalID: -389514237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_37
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb1939c952c9ad04c938cfe078901d84
+      internalID: -1988406243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_38
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acb9aa8edb81eaf4b8933e9707b89c9a
+      internalID: -249527832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_39
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c8e22651c080684fa2b7938dd823167
+      internalID: -699024240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_40
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4e2a701851e21f844a136c6568b4461c
+      internalID: -1126570605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_41
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 1467
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2b6c7c831ed1574eae3b16bbb603bf4
+      internalID: -333526527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ef0297819b5326b41b82cd3a49d2445b
+      internalID: -1335892754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_43
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07d35951fbc035b45a29a6f96a8cdc2b
+      internalID: 1130461960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_44
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eefb015c7395b1f43ae54d3170b580b6
+      internalID: -332604111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_45
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ba3a69ae8bb634f8f944cb5027b9b8
+      internalID: -1779051007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_46
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 494f354bb8123424182550e82f62da14
+      internalID: 2098819880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_47
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 980
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4f738a0133f73e24ba3700ba6f0d92f3
+      internalID: 1117070006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cafea2b86d4c5924aa589af96da1802e
+      internalID: -1157490434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_49
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b455ca8a5dd6ce54aaef590d164f5f2f
+      internalID: 1992676985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_50
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e087b223d65729d4886350763c8b854d
+      internalID: -316029848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_51
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 15835e12fe12c44449bf4c7068d0dcd5
+      internalID: -2125088448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_52
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 999c36c4257476743979dbefb38a8ddd
+      internalID: 556606947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_53
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 493
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de2f12717c7613f4285d017889ce5c7a
+      internalID: 499601020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2b77a928d928594abe360ed8ea7fbfd
+      internalID: -909734295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_55
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d29a0f034be8e6349bd1038a68b6cc4c
+      internalID: 224733030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_56
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a77bc01ac8a1dd488fc55324bba94db
+      internalID: -1732208699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_57
+      rect:
+        serializedVersion: 2
+        x: 2649
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ea550ddd368cf4095e604f01c45ce9
+      internalID: -1111795847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_58
+      rect:
+        serializedVersion: 2
+        x: 3532
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7de3314ed35636748891416d1f52f063
+      internalID: 1734187055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color Fire Particles animation_59
+      rect:
+        serializedVersion: 2
+        x: 4415
+        y: 6
+        width: 883
+        height: 487
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 91ba55ca360ded24e95c932ce36c1d32
+      internalID: 1108674830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 66881b1f16d8e40439383938754307fe
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":6.0,"y":10.0},"gridSpriteSize":{"x":883.0,"y":487.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Color Fire Particles animation_0: -885146331
+      Color Fire Particles animation_1: 3225310
+      Color Fire Particles animation_10: 773489308
+      Color Fire Particles animation_11: -1769453010
+      Color Fire Particles animation_12: -867849505
+      Color Fire Particles animation_13: 398413484
+      Color Fire Particles animation_14: -342805746
+      Color Fire Particles animation_15: -677687903
+      Color Fire Particles animation_16: 372226864
+      Color Fire Particles animation_17: -1699008752
+      Color Fire Particles animation_18: -1923166079
+      Color Fire Particles animation_19: -641631536
+      Color Fire Particles animation_2: 628461703
+      Color Fire Particles animation_20: -1220084468
+      Color Fire Particles animation_21: -1778781899
+      Color Fire Particles animation_22: -1868873411
+      Color Fire Particles animation_23: 580862131
+      Color Fire Particles animation_24: 355571120
+      Color Fire Particles animation_25: 584756817
+      Color Fire Particles animation_26: 695410163
+      Color Fire Particles animation_27: 1105148815
+      Color Fire Particles animation_28: -472137383
+      Color Fire Particles animation_29: 1898998550
+      Color Fire Particles animation_3: 1118892329
+      Color Fire Particles animation_30: 1966457423
+      Color Fire Particles animation_31: 9639592
+      Color Fire Particles animation_32: 246472101
+      Color Fire Particles animation_33: 400921123
+      Color Fire Particles animation_34: -118284702
+      Color Fire Particles animation_35: -558102300
+      Color Fire Particles animation_36: -389514237
+      Color Fire Particles animation_37: -1988406243
+      Color Fire Particles animation_38: -249527832
+      Color Fire Particles animation_39: -699024240
+      Color Fire Particles animation_4: 2084791506
+      Color Fire Particles animation_40: -1126570605
+      Color Fire Particles animation_41: -333526527
+      Color Fire Particles animation_42: -1335892754
+      Color Fire Particles animation_43: 1130461960
+      Color Fire Particles animation_44: -332604111
+      Color Fire Particles animation_45: -1779051007
+      Color Fire Particles animation_46: 2098819880
+      Color Fire Particles animation_47: 1117070006
+      Color Fire Particles animation_48: -1157490434
+      Color Fire Particles animation_49: 1992676985
+      Color Fire Particles animation_5: -1799055717
+      Color Fire Particles animation_50: -316029848
+      Color Fire Particles animation_51: -2125088448
+      Color Fire Particles animation_52: 556606947
+      Color Fire Particles animation_53: 499601020
+      Color Fire Particles animation_54: -909734295
+      Color Fire Particles animation_55: 224733030
+      Color Fire Particles animation_56: -1732208699
+      Color Fire Particles animation_57: -1111795847
+      Color Fire Particles animation_58: 1734187055
+      Color Fire Particles animation_59: 1108674830
+      Color Fire Particles animation_6: -827769218
+      Color Fire Particles animation_7: 740560140
+      Color Fire Particles animation_8: -1319338337
+      Color Fire Particles animation_9: -184556712
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

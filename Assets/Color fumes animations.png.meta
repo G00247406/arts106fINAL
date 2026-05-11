@@ -1,0 +1,1499 @@
+fileFormatVersion: 2
+guid: c27081ed9f11b1a4cbcf8715b6e7ce03
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Color fumes animations_0
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 4489
+        width: 147
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 613fa5a9465675b4cba38df7a0b82141
+      internalID: 1336498236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_1
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 4497
+        width: 241
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7570c6fb7192dd04f99ea92d59c78699
+      internalID: -1827510494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_2
+      rect:
+        serializedVersion: 2
+        x: 2058
+        y: 4492
+        width: 321
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b0e1a1f2049d83439b42deee09a99fb
+      internalID: -2021901941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_3
+      rect:
+        serializedVersion: 2
+        x: 2869
+        y: 4508
+        width: 485
+        height: 368
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38af3175e61135a439ec904294fd43a3
+      internalID: 1494325031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_4
+      rect:
+        serializedVersion: 2
+        x: 3858
+        y: 4518
+        width: 345
+        height: 328
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 545f5794e15af374db6ab8910601d3ba
+      internalID: -45484874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_5
+      rect:
+        serializedVersion: 2
+        x: 4666
+        y: 4510
+        width: 412
+        height: 318
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38a75a65eae91c04f85c72b1513626df
+      internalID: -1453659481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_6
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 3981
+        width: 481
+        height: 445
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c75538474359e0c43aca8a83a76540a4
+      internalID: -353489531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_7
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 4021
+        width: 468
+        height: 353
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 098b424f77fe6a34a927f98ea5d8922d
+      internalID: 1797285815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_8
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 3998
+        width: 442
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab02b804f0503064a8d08ff5c032798b
+      internalID: 1179132091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_9
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 3979
+        width: 487
+        height: 467
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2901a77ab1a1814bab7a63969d45814
+      internalID: -2127682249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_10
+      rect:
+        serializedVersion: 2
+        x: 3714
+        y: 3990
+        width: 639
+        height: 402
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58dc07bf62a4abc49880da80e69256ff
+      internalID: -1870375708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_11
+      rect:
+        serializedVersion: 2
+        x: 4437
+        y: 4016
+        width: 766
+        height: 441
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2337f450d44575c4082036738e5ae39f
+      internalID: -2147159497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3455
+        width: 764
+        height: 436
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e4c0d6c8685f3447b341c7d3dde52b4
+      internalID: 1669163219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_13
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 3493
+        width: 819
+        height: 408
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 386fc17935333c54a892c2b1cf55c93a
+      internalID: 1648317290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_14
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 3488
+        width: 703
+        height: 411
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2784420c564552241baadb390529e464
+      internalID: -69910278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_15
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 3477
+        width: 774
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a0e5579a6bfb184c845785f12991a57
+      internalID: 2099814521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_16
+      rect:
+        serializedVersion: 2
+        x: 3665
+        y: 3452
+        width: 740
+        height: 473
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a79bac45142b00488ae3f31081e161d
+      internalID: -2093687747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_17
+      rect:
+        serializedVersion: 2
+        x: 4498
+        y: 3454
+        width: 802
+        height: 490
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 38460e428706add4fa42002d45a65b58
+      internalID: -729519464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2937
+        width: 876
+        height: 495
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2eb8b6fb9f4ccac4da4c4130d4132287
+      internalID: -128181425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_19
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 2978
+        width: 854
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 524fe9d5f892ceb4c8021bb41c4033be
+      internalID: -1370907885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_20
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 2916
+        width: 892
+        height: 444
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 052eb808f486c7e4f89668690be18012
+      internalID: 2041682844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_21
+      rect:
+        serializedVersion: 2
+        x: 2698
+        y: 2909
+        width: 840
+        height: 490
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2e87372ccb1da840822d72264322cf2
+      internalID: -377467967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_22
+      rect:
+        serializedVersion: 2
+        x: 3563
+        y: 2935
+        width: 757
+        height: 456
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f8bb02e65658014aafedfdce46b1b2f
+      internalID: -1472050316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_23
+      rect:
+        serializedVersion: 2
+        x: 4436
+        y: 2951
+        width: 864
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e927557b2935bef4cbb90d2d8d426377
+      internalID: -1786598400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_24
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 2437
+        width: 854
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a670c67a704257740a4b5ae659205794
+      internalID: 1737770520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_25
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 2428
+        width: 771
+        height: 471
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b51062debc139d41aa4ef172a43a7f6
+      internalID: -1798385358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_26
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 2430
+        width: 825
+        height: 485
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd4f5661d0b195442a12ff5194e0b531
+      internalID: 809940874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_27
+      rect:
+        serializedVersion: 2
+        x: 2675
+        y: 2464
+        width: 818
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c0a50c091e15a55468d59ba50d65903c
+      internalID: -648388477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_28
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 2458
+        width: 821
+        height: 446
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d97dc03143019224fa067c6b53f02e90
+      internalID: -1787669701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_29
+      rect:
+        serializedVersion: 2
+        x: 4503
+        y: 2458
+        width: 718
+        height: 418
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0080efa2875580458c0f8dff81ceda2
+      internalID: 1294262434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_30
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 1992
+        width: 767
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f367ead5276ea1e479b5ca0f1757a594
+      internalID: 2146096227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_31
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1967
+        width: 635
+        height: 400
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 384b1413f68ea1546a0f9498c767a336
+      internalID: -1539116598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_32
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 1953
+        width: 484
+        height: 475
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34415d7d7690a334e8c27a30dbaf3464
+      internalID: -1786451189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_33
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 1974
+        width: 448
+        height: 424
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a72a98aa02f503d4d83781d3e7a6a237
+      internalID: 231032261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_34
+      rect:
+        serializedVersion: 2
+        x: 3721
+        y: 1996
+        width: 470
+        height: 356
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 231395f4febfee043b82a93b260bf846
+      internalID: -419977080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_35
+      rect:
+        serializedVersion: 2
+        x: 4697
+        y: 1958
+        width: 485
+        height: 447
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3b70ca87d6669942b41abab709220f6
+      internalID: -319550514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1430
+        width: 807
+        height: 488
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05b414a06eab08749be77fcb9de9738e
+      internalID: -209406398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_37
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 1425
+        width: 745
+        height: 478
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2b5155f37392bfd47a1d93afe0ddc0e4
+      internalID: -2062003672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_38
+      rect:
+        serializedVersion: 2
+        x: 1772
+        y: 1454
+        width: 767
+        height: 431
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e42ed73bed80b164697ec856415fd184
+      internalID: 1529238802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_39
+      rect:
+        serializedVersion: 2
+        x: 2720
+        y: 1464
+        width: 709
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5791a33531544674f8972dea73fe4aa1
+      internalID: -2063588538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_40
+      rect:
+        serializedVersion: 2
+        x: 3547
+        y: 1466
+        width: 825
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c91bed8f72001e428d4affcf372d1d2
+      internalID: -241682089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_41
+      rect:
+        serializedVersion: 2
+        x: 4541
+        y: 1433
+        width: 759
+        height: 436
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13b9319792d1d284388aa9825b84cd7c
+      internalID: 1241458094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_42
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 923
+        width: 869
+        height: 439
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: af23a08a500175b449ed170de4036ec9
+      internalID: 369419549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_43
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 911
+        width: 754
+        height: 456
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304d2e46c1007be499004894c255d5d5
+      internalID: -806320638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_44
+      rect:
+        serializedVersion: 2
+        x: 1757
+        y: 884
+        width: 842
+        height: 491
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f194bfcac324564e8629357f4da4bd9
+      internalID: -1128682712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_45
+      rect:
+        serializedVersion: 2
+        x: 2654
+        y: 887
+        width: 853
+        height: 451
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a9f3a9f32ffc2d42be1f89b5c7086f0
+      internalID: -1657934585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_46
+      rect:
+        serializedVersion: 2
+        x: 3526
+        y: 952
+        width: 849
+        height: 428
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c804ac35b304d6c4a8d37200c3ee6652
+      internalID: 2051092353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_47
+      rect:
+        serializedVersion: 2
+        x: 4422
+        y: 910
+        width: 878
+        height: 499
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9da94389889d7184386cc66742ee735b
+      internalID: 2023749254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_48
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 432
+        width: 708
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47fd893d57a02c04885ed2ce82ee52f0
+      internalID: 1740547833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_49
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 429
+        width: 822
+        height: 449
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6bed0812db9b4774696c83e948c7db30
+      internalID: -308359943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_50
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 439
+        width: 822
+        height: 415
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 047faf5957bcc274d9f06b40fa3b1437
+      internalID: 60859667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_51
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 422
+        width: 769
+        height: 452
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dfd6d68f1c766c41bd4d91ada603b94
+      internalID: 855854408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_52
+      rect:
+        serializedVersion: 2
+        x: 4435
+        y: 424
+        width: 853
+        height: 465
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 20db01f32a962dd4f9d1c1920be2baeb
+      internalID: 1929708843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_53
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 42
+        width: 406
+        height: 315
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de3323f8a38831045988530089399cf1
+      internalID: -1165723262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_54
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 0
+        width: 344
+        height: 335
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f31ea1ef1743fcb46b2c4a3bb91ef5af
+      internalID: 918254311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_55
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 0
+        width: 486
+        height: 369
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad70adfa210f30a4d9ec04158cac5b1a
+      internalID: -431377231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_56
+      rect:
+        serializedVersion: 2
+        x: 2962
+        y: 0
+        width: 325
+        height: 316
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a609a4d6d33434284e6cdb2f7db6b2
+      internalID: -1095794570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_57
+      rect:
+        serializedVersion: 2
+        x: 3841
+        y: 10
+        width: 248
+        height: 231
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e7c9c22468539c4fa4bb85ab275a5e2
+      internalID: -378851071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_58
+      rect:
+        serializedVersion: 2
+        x: 4818
+        y: 22
+        width: 149
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df544024ce8c64c4eba4483c59991662
+      internalID: -1017388074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Color fumes animations_59
+      rect:
+        serializedVersion: 2
+        x: 2662
+        y: 418
+        width: 834
+        height: 454
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6ff139af53093404d9e33ebf2c854770
+      internalID: 744775528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: a41d629e7ae530749bb30c38dd7ab77c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Color fumes animations_0: 1336498236
+      Color fumes animations_1: -1827510494
+      Color fumes animations_10: -1870375708
+      Color fumes animations_11: -2147159497
+      Color fumes animations_12: 1669163219
+      Color fumes animations_13: 1648317290
+      Color fumes animations_14: -69910278
+      Color fumes animations_15: 2099814521
+      Color fumes animations_16: -2093687747
+      Color fumes animations_17: -729519464
+      Color fumes animations_18: -128181425
+      Color fumes animations_19: -1370907885
+      Color fumes animations_2: -2021901941
+      Color fumes animations_20: 2041682844
+      Color fumes animations_21: -377467967
+      Color fumes animations_22: -1472050316
+      Color fumes animations_23: -1786598400
+      Color fumes animations_24: 1737770520
+      Color fumes animations_25: -1798385358
+      Color fumes animations_26: 809940874
+      Color fumes animations_27: -648388477
+      Color fumes animations_28: -1787669701
+      Color fumes animations_29: 1294262434
+      Color fumes animations_3: 1494325031
+      Color fumes animations_30: 2146096227
+      Color fumes animations_31: -1539116598
+      Color fumes animations_32: -1786451189
+      Color fumes animations_33: 231032261
+      Color fumes animations_34: -419977080
+      Color fumes animations_35: -319550514
+      Color fumes animations_36: -209406398
+      Color fumes animations_37: -2062003672
+      Color fumes animations_38: 1529238802
+      Color fumes animations_39: -2063588538
+      Color fumes animations_4: -45484874
+      Color fumes animations_40: -241682089
+      Color fumes animations_41: 1241458094
+      Color fumes animations_42: 369419549
+      Color fumes animations_43: -806320638
+      Color fumes animations_44: -1128682712
+      Color fumes animations_45: -1657934585
+      Color fumes animations_46: 2051092353
+      Color fumes animations_47: 2023749254
+      Color fumes animations_48: 1740547833
+      Color fumes animations_49: -308359943
+      Color fumes animations_5: -1453659481
+      Color fumes animations_50: 60859667
+      Color fumes animations_51: 855854408
+      Color fumes animations_52: 1929708843
+      Color fumes animations_53: -1165723262
+      Color fumes animations_54: 918254311
+      Color fumes animations_55: -431377231
+      Color fumes animations_56: -1095794570
+      Color fumes animations_57: -378851071
+      Color fumes animations_58: -1017388074
+      Color fumes animations_59: 744775528
+      Color fumes animations_6: -353489531
+      Color fumes animations_7: 1797285815
+      Color fumes animations_8: 1179132091
+      Color fumes animations_9: -2127682249
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
